@@ -1,8 +1,16 @@
+## 👋 Hi there, I'm YOG.
+
 <p align="center" href="https://git.io/typing-svg">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&pause=1000&color=E4E4E4&center=true&vCenter=true&width=435&lines=%F0%9F%8C%BF++Yog+Tandel.;%F0%9F%8C%B1+Informatics+Student;%F0%9F%93%A6+Full+Stack+Developer" alt="Typing SVG" /></a>
 </p>
 
-## 👋 Hi there, I'm YOG.
+## 🌟 Featured: the Clipwave ecosystem
+
+**Clipwave** is my flagship — it lets a streamer's viewers clip a live moment with a single Nightbot chat command, no clipping software needed. It grew into a small ecosystem:
+
+| Project | What it does |
+|---------|--------------|
+| 🎬 Clipwave | The product — `!clip` in chat → timestamped clips on clipwave.site. |
 
 ## 🛠️ Tech Stack
 
