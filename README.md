@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YogTandel/YogTandel/main/.github/assets/banner.svg?v=3" width="100%" alt="Yog Tandel — full-stack developer, informatics student, building Clipwave" />
+<img src="https://raw.githubusercontent.com/YogTandel/YogTandel/main/.github/assets/banner.svg?v=4" width="100%" alt="Yog Tandel — full-stack developer, informatics student, building Clipwave" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=560&lines=Building+Clipwave;Learning+Rust;Turning+ideas+into+products" alt="Building Clipwave, learning Rust, turning ideas into products" />
 
