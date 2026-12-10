@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4c1d95,100:8b5cf6&height=230&section=header&text=Yog%20Tandel&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Founder%20of%20Clipwave&descAlignY=58&descSize=18&descColor=e9d5ff" width="100%" alt="Yog Tandel" />
+<img src="./assets/banner.svg" width="100%" alt="Yog Tandel — Full-stack developer, Founder of Clipwave" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=560&lines=Building+Clipwave;Learning+Rust;Turning+ideas+into+products" alt="Building Clipwave, learning Rust, turning ideas into products" />
 
@@ -121,4 +121,4 @@ const yog = {
   <a href="https://clipwave.site"><img src="https://img.shields.io/badge/Clipwave-clipwave.site-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Clipwave" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:4c1d95,100:0f172a&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" alt="Thanks for stopping by" />
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
