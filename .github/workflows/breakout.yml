@@ -1,0 +1,43 @@
+name: Generate breakout game
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # daily
+  workflow_dispatch:
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate breakout SVGs
+        uses: cyprieng/github-breakout@v1
+        with:
+          github_username: ${{ github.repository_owner }}
+          paddle_color: "#f1ebe0"
+          ball_color: "#ff5b29"
+          bricks_colors: "#1f1c1a,#5a2412,#9c3410,#d94818,#ff5b29"
+
+      - name: Move SVGs to temp
+        run: |
+          mkdir -p /tmp/breakout
+          mv output/custom.svg /tmp/breakout/breakout-dark.svg
+          mv output/light.svg /tmp/breakout/breakout-light.svg
+
+      - name: Push to github-breakout branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan github-breakout
+          git rm -rf .
+          mkdir images
+          mv /tmp/breakout/* images/
+          git add images
+          git commit -m "chore: update breakout SVGs" || echo "No changes"
+          git push --force origin github-breakout
