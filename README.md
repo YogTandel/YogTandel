@@ -104,13 +104,13 @@ const yog = {
 | 📺 [**twitch-1440p-relay**](https://github.com/YogTandel/twitch-1440p-relay) | Watch Twitch in 1440p where it is capped at 1080p | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | 🌍 [**whenareyou**](https://github.com/YogTandel/whenareyou) | Python package for looking up time zones by location | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
-## 🐍 Contribution snake
+## 🎮 Contribution breakout
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YogTandel/YogTandel/output/github-snake-purple.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YogTandel/YogTandel/output/github-snake.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/YogTandel/YogTandel/output/github-snake-purple.svg" alt="Snake eating Yog's contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YogTandel/YogTandel/github-breakout/images/breakout-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YogTandel/YogTandel/github-breakout/images/breakout-light.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/YogTandel/YogTandel/github-breakout/images/breakout-dark.svg" alt="Breakout game played on Yog's contribution graph" />
   </picture>
 </p>
 
