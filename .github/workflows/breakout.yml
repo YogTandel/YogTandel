@@ -24,11 +24,18 @@ jobs:
           ball_color: "#ff5b29"
           bricks_colors: "#1f1c1a,#5a2412,#9c3410,#d94818,#ff5b29"
 
+      # Custom colors only produce custom.svg, so run again for the light version
+      - name: Generate default light SVG
+        uses: cyprieng/github-breakout@v1
+        with:
+          github_username: ${{ github.repository_owner }}
+          output_path: output-default
+
       - name: Move SVGs to temp
         run: |
           mkdir -p /tmp/breakout
           mv output/custom.svg /tmp/breakout/breakout-dark.svg
-          mv output/light.svg /tmp/breakout/breakout-light.svg
+          mv output-default/light.svg /tmp/breakout/breakout-light.svg
 
       - name: Push to github-breakout branch
         run: |
